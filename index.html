@@ -70,27 +70,90 @@ header button{border-color:var(--blue)}
  #print img{display:block;width:100%;height:100vh;object-fit:contain;break-after:page}
  #print img:last-child{break-after:auto}
 }
+/* professional theme */
+body{background:#f3f5f9;font-size:14px}
+header{position:sticky;top:0;z-index:5;padding:12px 28px;box-shadow:0 2px 10px rgba(16,53,122,.08)}
+header small{margin-left:auto;background:#eef2fb;border-radius:20px;padding:4px 12px;font-weight:600}
+main{grid-template-columns:320px 1fr;max-width:1600px;margin:auto;padding:20px 28px}
+aside,section{border-radius:14px;box-shadow:0 4px 18px rgba(20,35,70,.06);padding:20px}
+button{transition:filter .15s}button:hover:not(:disabled){filter:brightness(.93)}
+#drop{background:#f7f9fe;border-width:1.5px}
+#file-name{font-size:12px;margin-top:8px;color:#1c7a45;font-weight:600;overflow-wrap:anywhere}
+h2{text-transform:uppercase;letter-spacing:.06em;font-size:11px}
+#stats div{background:linear-gradient(180deg,#fff,#f6f8fd);border-top:3px solid var(--blue)}
+#prev{box-shadow:0 8px 24px rgba(20,35,70,.12);border-radius:4px}
+.tools{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.tools input{flex:1;min-width:180px}.tools button{width:auto;margin:0;padding:7px 16px}
+.tbl{max-height:420px;border:1px solid var(--line);border-radius:8px;margin-top:8px}
+th{background:var(--blue);color:#fff;padding:9px 8px;white-space:nowrap}
+td{padding:7px 8px}tbody tr:nth-child(even){background:#f8f9fc}
+tbody tr.sel{background:#dbe5fa}
+/* sign-in screen */
+#login{background:linear-gradient(180deg,#0083e8,#05488c);padding:20px;overflow:auto}
+#login .panel{position:relative;overflow:hidden;width:min(860px,100%);min-height:540px;margin:auto;padding:30px 16px;background:#fff;border-radius:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px rgba(0,20,60,.35)}
+.panel::before,.panel::after{content:"";position:absolute;border-radius:50%;background:linear-gradient(135deg,#0086ee,#054a90)}
+.panel::before{width:480px;height:480px;left:-150px;top:-200px}
+.panel::after{width:420px;height:420px;right:-160px;bottom:-220px}
+#login .card{position:relative;z-index:1;width:min(340px,100%);border-radius:16px;box-shadow:0 16px 45px rgba(10,40,90,.25)}
+.brand{border:0;padding:28px 36px 0}.brand img{max-width:220px}
+#login form{width:auto;padding:14px 36px 30px;box-shadow:none}
+#login h1{text-align:center;font-size:30px;color:#0b3f7e}
+#login p{text-align:center;margin:0 0 16px}
+#login input{background:#f1f2f4;border:0;padding:14px;margin-bottom:12px;border-radius:8px}
+.pw button{top:calc(50% - 6px)}
+#login #forgot{width:auto;margin:0;padding:0;background:none;color:#0b3f7e;font-size:12px}
+#login .go{background:linear-gradient(90deg,#05539f,#0074d4);border-radius:8px}
+/* dashboard */
+header{background:linear-gradient(90deg,#0a2250,#15489f);color:#fff;border-bottom:3px solid #d9a21b}
+header .title img{background:#fff;padding:7px 12px;border-radius:8px;height:40px}
+header .title span{font-size:19px}
+header small{background:rgba(255,255,255,.14)}
+header button{background:transparent;border-color:rgba(255,255,255,.6)}
+main{grid-template-columns:310px minmax(0,1fr);max-width:1800px}
+section{background:transparent;border:0;box-shadow:none;padding:0}
+h2 i{display:inline-block;width:20px;height:20px;margin-right:8px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;text-align:center;line-height:20px}
+#stats{gap:14px}
+#stats div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-top-width:1px;border-top-color:var(--line);border-radius:10px;padding:14px 16px;text-transform:uppercase;letter-spacing:.04em}
+#stats b{font-size:28px}
+.stage{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px 18px;margin-top:16px}
+.stage #prev{max-width:560px}
+h3{margin:0;font-size:15px;color:#0a2250}h3 small{font-weight:400;color:#6a758a;margin-left:8px}
+section>h3{margin-top:20px}
+.tools{margin-top:10px}.tbl{background:#fff}
+th{background:#0a2250}
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.bar>div{display:flex;gap:8px}.bar button{width:auto;margin:0;padding:7px 18px}
+.split{display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:22px;margin-top:8px;align-items:start}
+.sum{overflow:auto;max-height:420px}h4{margin:12px 0 8px;color:#0a2250}
+#summary{font-size:13px;color:#6a758a}#summary table{color:#17202e}
+summary{cursor:pointer;margin-top:18px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+summary i{display:inline-block;width:20px;height:20px;margin-right:8px;border-radius:50%;background:var(--blue);color:#fff;font-style:normal;text-align:center;line-height:20px}
+textarea{font-size:12px}
+@media(max-width:1100px){.split{grid-template-columns:1fr}}
+#summary th{white-space:normal;padding:8px 4px}#summary td{padding:7px 4px}
+#summary tfoot td{font-weight:700;background:#dbe5fa}
 </style>
 <style id="page"></style>
 </head>
 <body>
-<div id="login"><div class="card">
+<div id="login"><div class="panel"><div class="card">
  <div class="brand"><img class="logo" alt="LC Waikiki"></div>
  <form id="lf">
-  <h1>Welcome back</h1><p>Sign in to the Carton Sticker System</p>
-  <label for="u">Username</label><input id="u" autocomplete="username" placeholder="Enter username" required autofocus>
-  <label for="pw">Password</label>
-  <div class="pw"><input id="pw" type="password" autocomplete="current-password" placeholder="Enter password" required><button type="button" id="eye">Show</button></div>
+  <h1>Sign in</h1><p>Carton Sticker System</p>
+  <input id="u" aria-label="User name" autocomplete="username" placeholder="User Name" required autofocus>
+  <div class="pw"><input id="pw" aria-label="Password" type="password" autocomplete="current-password" placeholder="Password" required><button type="button" id="eye">Show</button></div>
+  <button type="button" id="forgot">Forgot Password?</button>
   <div id="err" role="alert"></div>
   <button class="go">Sign in</button>
  </form>
-</div></div>
+</div></div></div>
 <header><div class="title"><img class="logo" alt="LC Waikiki"><span>Carton Sticker System</span></div><small>Label size 150 × 100 mm</small><button id="out">Sign out</button></header>
 <main>
 <aside>
  <div id="drop"><b>Drop packing list here</b><br>or click to browse<br><small>Excel files, multiple allowed</small></div>
  <input id="file" type="file" accept=".xlsx,.xls,.xlsm" multiple hidden>
- <h2>Carton selection</h2>
+ <div id="file-name"></div>
+ <h2><i>1</i>Carton selection</h2>
  <label>Carton numbering</label>
  <select id="mode">
   <option value="code">Restart per Special Code</option>
@@ -101,28 +164,33 @@ header button{border-color:var(--blue)}
   <div><label>From carton</label><input id="from" type="number" min="1"></div>
   <div><label>To carton</label><input id="to" type="number" min="1"></div>
  </div>
- <h2>Print settings</h2>
+ <h2><i>2</i>Print settings</h2>
  <label>Orientation</label>
  <select id="orient">
   <option value="land">Landscape (150 × 100 mm)</option>
   <option value="rot">Rotated 90° (100 mm roll, ZT411)</option>
  </select>
- <h2>Label text</h2>
+ <details><summary><i>3</i>Label text</summary>
  <label>Consignee (first line is company name)</label>
- <textarea id="addr" rows="4">LC WAIKIKI MAĞAZACILIK. HİZ. TİC. A.Ş.
+ <textarea wrap="off" id="addr" rows="4">LC WAIKIKI MAĞAZACILIK. HİZ. TİC. A.Ş.
 15 Temmuz Mah. Gülbahar Cad. No:41
 34212 Bağcilar Istanbul - Turkey
 Tel: + 90 212 657 55 55</textarea>
  <label>Country of origin</label><input id="origin" value="EGYPT" dir="ltr">
- <button id="btnPrint" disabled>Print labels</button>
- <button id="btnPdf" disabled>Download PDF</button>
+</details>
 </aside>
 <section>
  <div id="stats">Upload a packing list to see its cartons.</div>
  <div id="warn"></div>
- <canvas id="prev" width="1772" height="1181"></canvas>
- <div class="row nav"><button id="prevB">Previous</button><input id="idx" readonly style="text-align:center;margin-top:10px"><button id="nextB">Next</button></div>
- <div class="tbl"><table><thead><tr><th>Carton</th><th>Special Code</th><th>N.W</th><th>G.W</th><th>Pcs</th><th>Order</th></tr></thead><tbody id="rows"></tbody></table></div>
+ <div class="stage"><div class="bar"><h3>Label preview <small>150 × 100 mm</small></h3><div> <button id="btnPrint" disabled>Print labels</button>
+ <button id="btnPdf" disabled>Download PDF</button>
+</div></div><div class="split"><div><canvas id="prev" width="1772" height="1181"></canvas>
+ <div class="row nav"><button id="prevB">Previous</button><input id="idx" readonly style="text-align:center;margin-top:10px"><button id="nextB">Next</button></div></div>
+ <div class="sum"><h4>Shipment summary</h4><div id="summary">No packing list loaded.</div></div></div>
+ </div>
+ <h3>Carton list</h3>
+ <div class="tools"><input id="q" type="search" placeholder="Search the table: code, style, type, size, order"><button id="xl" disabled>Export to Excel</button><button id="clear">Clear</button></div>
+ <div class="tbl"><table><thead><tr><th>Carton</th><th>Special Code</th><th>Style</th><th>Assortment Type</th><th>Size Wise (pcs / carton)</th><th>N.W</th><th>G.W</th><th>Pcs</th><th>Order</th></tr></thead><tbody id="rows"></tbody></table></div>
 </section>
 </main>
 <div id="print"></div>
@@ -132,14 +200,17 @@ const LOGO='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQoAAAAmCAYAAAA80tUwAA
 document.querySelectorAll('img.logo').forEach(i=>i.src=LOGO);
 $('eye').onclick=()=>{const h=$('pw').type==='password';$('pw').type=h?'text':'password';$('eye').textContent=h?'Hide':'Show'};
 // ===== LOGIN: change the username and password here =====
-const USERS={ 'LC WAIKIKI':'lc waikiki@2027' };
+// value = SHA-256 hash of the password, not the password itself
+const USERS={ 'admin':'03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4' };
+const sha=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
 // ========================================================
-$('lf').onsubmit=e=>{
+$('lf').onsubmit=async e=>{
  e.preventDefault();
  const u=$('u').value.trim();
- if(Object.hasOwn(USERS,u)&&USERS[u]===$('pw').value){$('login').hidden=true;$('lf').reset();$('pw').type='password';$('err').textContent=''}
+ if(Object.hasOwn(USERS,u)&&USERS[u]===await sha($('pw').value)){$('login').hidden=true;$('lf').reset();$('pw').type='password';$('err').textContent=''}
  else $('err').textContent='Wrong username or password';
 };
+$('forgot').onclick=()=>{$('err').textContent='Please contact your system administrator.'};
 $('out').onclick=()=>location.reload();
 let all=[],list=[],cur=0;
 const clean=v=>String(v??'').replace(/\s+/g,' ').trim();
@@ -152,9 +223,15 @@ function parse(rows,src,warn){
  const col=re=>head.findIndex(t=>re.test(t));
  const c={code:col(/^SPECIAL CODE$/),ctn:col(/^CTNS? NUMBER/),n:col(/^NO\.? OF CTNS/),nw:col(/^NE?T .*PER CTN/),gw:col(/^GROSS .*PER CTN/),dim:col(/CARTON DIMENSION/),pcs:col(/PER CTN$/),order:col(/^ORDER NO/)};
  c.pcs=col(/TOTAL (PRS|PCS) PER CTN/);
+ c.style=col(/^STYLE( NAME)?$/);c.type=col(/^ASSORTMENT (SIZE|TYPE)$/);
+ if(c.style<0||c.type<0)warn.push(src+': STYLE NAME or ASSORTMENT column not found');
  const miss=['ctn','nw','gw','dim'].filter(k=>c[k]<0);
  if(miss.length){warn.push(src+': missing columns ('+miss.join(', ')+')');return [];}
  const out=[];
+ // size columns sit between the ASSORTMENT column and QTY ASSORTMENT SIZES; labels are on the next header row
+ const end=col(/^QTY\.? ASSORTMENT/),sizes=[];
+ for(let k=c.type+1;c.type>=0&&k<end;k++){const t=clean(rows[h+1]?.[k]);if(t)sizes.push([k,t])}
+ if(!sizes.length)warn.push(src+': size columns not found');
  for(let i=h+1;i<rows.length;i++){
   const r=rows[i];
   if(r.some(x=>/^TOTAL$/i.test(clean(x))))break;
@@ -164,7 +241,11 @@ function parse(rows,src,warn){
   if(c.n>=0&&num(r[c.n])!==b-a+1)warn.push(`${src} row ${i+1}: range ${a}-${b} does not match carton count ${r[c.n]}`);
   const nw=num(r[c.nw]),gw=num(r[c.gw]),dim=[0,1,2].map(k=>clean(r[c.dim+k]));
   if(!(nw>0&&gw>0)||dim.some(d=>!d))warn.push(`${src} row ${i+1}: missing weight or dimension`);
-  for(let n=a;n<=b;n++)out.push({src,n,code,nw,gw,dim,pcs:r[c.pcs]??'',order:clean(r[c.order])});
+  const q=sizes.map(([k,t])=>[t,num(r[k])||0]).filter(v=>v[1]),sum=q.reduce((t,v)=>t+v[1],0);
+  const pcs=num(r[c.pcs]),m=sum?pcs/sum:0;
+  if(sizes.length&&!Number.isInteger(m))warn.push(`${src} row ${i+1}: size quantities do not add up to pieces per carton`);
+  const sw=q.map(([t,v])=>`${t}: ${Number.isInteger(m)?v*m:v}`).join(' | ');
+  for(let n=a;n<=b;n++)out.push({src,n,code,nw,gw,dim,pcs:r[c.pcs]??'',order:clean(r[c.order]),style:clean(r[c.style]),type:clean(r[c.type]),sw});
  }
  return out;
 }
@@ -190,6 +271,7 @@ async function load(files){
   }catch(e){warn.push(f.name+': could not read the file')}
  }
  $('warn').textContent=warn.join('\n');
+ $('file-name').textContent=files.map(f=>'✓ '+f.name).join(', ');
  $('code').innerHTML='<option value="">All</option>'+[...new Set(all.map(x=>x.code))].map(c=>`<option>${c.replace(/</g,'&lt;')}</option>`).join('');
  $('from').value=$('to').value='';
  refresh();
@@ -203,10 +285,18 @@ function refresh(){
  all.forEach(x=>{const k=key(x);seq[k]=(seq[k]||0)+1;x.no=byCode?seq[k]:x.n;x.of=tot[k]});
  const code=$('code').value,a=+$('from').value||1,b=+$('to').value||Infinity;
  list=all.filter(x=>(!code||x.code===code)&&x.no>=a&&x.no<=b);
- cur=0;
+ cur=0;$('q').value='';$('xl').disabled=!list.length;
  const sum=k=>list.reduce((s,x)=>s+(x[k]||0),0).toFixed(2);
  $('stats').innerHTML=[['Labels',list.length],['Pieces',list.reduce((s,x)=>s+(num(x.pcs)||0),0)],['Net weight (kg)',sum('nw')],['Gross weight (kg)',sum('gw')]].map(([t,v])=>`<div><b>${v}</b>${t}</div>`).join('');
- $('rows').innerHTML=list.map((x,i)=>`<tr data-i="${i}"><td>${x.no} / ${x.of}</td><td>${x.code.replace(/</g,'&lt;')}</td><td>${x.nw.toFixed(2)}</td><td>${x.gw.toFixed(2)}</td><td>${x.pcs}</td><td>${x.order.replace(/</g,'&lt;')}</td></tr>`).join('');
+ $('rows').innerHTML=list.map((x,i)=>`<tr data-i="${i}"><td>${x.no} / ${x.of}</td><td>${x.code.replace(/</g,'&lt;')}</td><td>${x.style.replace(/</g,'&lt;')}</td><td>${x.type.replace(/</g,'&lt;')}</td><td style="white-space:nowrap">${x.sw.replace(/</g,'&lt;')}</td><td>${x.nw.toFixed(2)}</td><td>${x.gw.toFixed(2)}</td><td>${x.pcs}</td><td>${x.order.replace(/</g,'&lt;')}</td></tr>`).join('');
+ // qty = pieces per assortment type
+ const g={},blank=()=>({a:0,non:0,mix:0,p:0,n:0,nw:0,gw:0}),T=blank();
+ list.forEach(x=>{
+  const v=g[x.code]||(g[x.code]=blank()),t=x.type.toUpperCase(),k=/NON/.test(t)?'non':/MIX/.test(t)?'mix':/ASSORT/.test(t)?'a':'',q=num(x.pcs)||0;
+  [v,T].forEach(o=>{if(k)o[k]+=q;o.p+=q;o.n++;o.nw+=x.nw||0;o.gw+=x.gw||0});
+ });
+ const tr=(name,v)=>`<tr><td>${name.replace(/</g,'&lt;')}</td><td>${v.a}</td><td>${v.non}</td><td>${v.mix}</td><td>${v.p}</td><td>${v.n}</td><td>${v.nw.toFixed(2)}</td><td>${v.gw.toFixed(2)}</td></tr>`;
+ $('summary').innerHTML=list.length?'<table><thead><tr><th>Special Code</th><th>Assort. Qty</th><th>Non Assort. Qty</th><th>Mix Qty</th><th>TTL Pcs</th><th>TTL Cartons</th><th>N.W (kg)</th><th>G.W (kg)</th></tr></thead><tbody>'+Object.entries(g).map(([k,v])=>tr(k,v)).join('')+'</tbody><tfoot>'+tr('TOTAL',T)+'</tfoot></table>':'No packing list loaded.';
  $('btnPrint').disabled=$('btnPdf').disabled=!list.length;
  show();
 }
@@ -268,6 +358,14 @@ $('btnPdf').onclick=()=>busy($('btnPdf'),async step=>{
  pdf.save('LCW_Stickers_'+(list[0].order||'PL')+'.pdf');
 });
 
+$('q').oninput=()=>{const q=$('q').value.trim().toLowerCase();[...$('rows').children].forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q))};
+$('xl').onclick=()=>{
+ const ws=XLSX.utils.json_to_sheet(list.map(x=>({Carton:x.no,Of:x.of,'Special Code':x.code,Style:x.style,'Assortment Type':x.type,'Size Wise':x.sw,'N.W':x.nw,'G.W':x.gw,Pcs:num(x.pcs)||0,Order:x.order,'Dimensions (cm)':x.dim.join(' x ')})));
+ ws['!cols']=[8,8,18,40,20,48,8,8,8,12,16].map(wch=>({wch}));
+ const wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,ws,'Cartons');
+ XLSX.writeFile(wb,'LCW_Cartons_'+(list[0].order||'PL')+'.xlsx');
+};
+$('clear').onclick=()=>{all=[];$('warn').textContent=$('file-name').textContent='';$('code').innerHTML='<option value="">All</option>';$('from').value=$('to').value='';refresh()};
 $('drop').onclick=()=>$('file').click();
 $('file').onchange=e=>{load([...e.target.files]);e.target.value=''};
 $('drop').ondragover=e=>{e.preventDefault();$('drop').classList.add('on')};
